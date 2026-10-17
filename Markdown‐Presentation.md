@@ -25,3 +25,7 @@ Site officiel	https://www.mercedes-benz.fr/|
 * **Classe C** : la berline (ou break) polyvalente, l’un des best-sellers de la marque.[2](https://fr.wikipedia.org/wiki/Mercedes-Benz_Classe_C)
 * **GLC** : le SUV de taille moyenne, très populaire en Europe.[3](https://fr.wikipedia.org/wiki/Mercedes-Benz_Classe_GLC)
 * **AMG GT** : la sportive haute performance, signée par la division AMG.[4](https://fr.wikipedia.org/wiki/Mercedes-AMG_GT_I)
+
+- [x] Mercedes
+- [ ] BMW
+- [ ] Audi
